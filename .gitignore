@@ -1,0 +1,22 @@
+# PlatformIO
+.pio/
+.vscode/
+.clang_complete
+.gcc-flags.json
+
+# Build artifacts
+*.bin
+*.elf
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Frontend node_modules (already in frontend/.gitignore)
+frontend/node_modules/
+frontend/build/
+
+# Temporary files
+*.tmp
+*.log
